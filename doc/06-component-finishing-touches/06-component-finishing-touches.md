@@ -1,8 +1,8 @@
 # Portfolio Part 6: Finishing Touches
 
-- **Name**: <!-- TODO: fill with first and last name (e.g., Brutus Buckeye) and delete this comment -->
-- **Dot Number**: <!-- TODO: fill with OSU dot number (e.g., buckeye.17) and delete this comment -->
-- **Due Date**: <!-- TODO: fill out with due date and time (e.g., 10/17 @ 3:10 PM EST) and delete this comment -->
+- **Name**: Roshni Patel
+- **Dot Number**: Patel.6429
+- **Due Date**: 11/13
 
 ## Assignment Overview
 
@@ -49,8 +49,6 @@ Many of these additional techniques are somewhat out of the scope of this
 course, but just knowing about them could set you up for long term success.
 
 ## Assignment Checklist
-
-<!-- TODO: browse the checklist then delete this comment -->
 
 To be sure you have completed everything on this assignment, we have littered
 this document with TODO comments. You can browse all of them in VSCode by
@@ -140,8 +138,6 @@ merges, you will need to pull the changes from main into your current branch
 to see them. If you don't like this workflow, you may try following the
 rebase strategies described [here](https://stackoverflow.com/questions/35790561/working-while-waiting-for-pending-pr)
 and [here](https://stackoverflow.com/questions/18021888/continue-working-on-a-git-branch-after-making-a-pull-request).
-
-<!-- TODO: make a new branch from main then delete this comment -->
 
 ## Assignment Tasks
 
@@ -307,18 +303,33 @@ Take some time to fill them out honestly.
 > complete the portfolio project, how much better (or worse) do you think you
 > understand software development and why?
 
-<!-- TODO: discuss -->
+I understand software development better now, mostly because I had to build
+one project in stages instead of finishing one small assignment at a time.
+Each part depended on the one before it, so a mistake early on caused problems
+later. For example, I had a proof-of-concept class and an interface that both
+needed the name Watchlist, and that clash caused errors across my other files
+until I renamed things. That felt like a real developer problem, because the
+code itself was fine and the trouble was how everything fit together.
 
 > Also, did the portfolio project surface any gaps in your own knowledge of
 > software development. If so, what are those gaps and how did you address them?
 
-<!-- TODO: discuss -->
+My biggest gap was knowing how a project is set up: file names, imports,
+packages, and which files can see each other. At first I didn't understand why
+red errors showed up on every method in my abstract class, when the real
+problem was one missing interface. I addressed it by reading the error
+messages more carefully, checking my file list, and fixing one problem at a
+time instead of trying to change everything at once.
 
 > Finally, as a part of completing the portfolio project, to what extent has
 > your perspective of software development changed, if at all? In other words,
 > is software development something you still enjoy? If not, why not?
 
-<!-- TODO: discuss -->
+My view is mixed. I liked planning the design and seeing the pieces fit
+together, and it felt good when the code finally compiled. I found it
+frustrating when I spent a long time on setup problems that had nothing to do
+with the design. Overall I still enjoy it, but I now know that a lot of the
+work is fixing and organizing, not just writing new code.
 
 > One of the challenges of completing the portfolio project is picking up a lot
 > of skills on your own. Some of these skills are, of course, software skills.
@@ -326,29 +337,43 @@ Take some time to fill them out honestly.
 > this process. Therefore, the first question is what skills did you pick up
 > through this process?
 
-<!-- TODO: discuss -->
+On the software side, I got better at reading error messages and debugging, and
+I learned to use Git and GitHub with branches and pull requests. On the
+non-software side, I got better at planning and breaking a big project into
+small steps, since I did it one part at a time.
 
 > The follow-up question is: could you rephrase these skills you picked up
 > as bullet points that you could put on a resume? Try it below.
 
-<!-- TODO: discuss -->
+- Debugged compile errors across a multi-file Java project
+- Used Git and GitHub (branches, merges, pull requests) to manage changes
+  across several project milestones
+- Planned and delivered a software component in stages, from design to tested
+  implementation
+- Designed layered Java components with interfaces and design-by-contract
+  documentation
 
 > Next, how has working on this project affected your career trajectory?
 > In other words, do you now hate the topic you picked? Or, are you even more
 > interested in it? Both outcomes are valuable to your personal development.
 
-<!-- TODO: discuss -->
+I'm still interested in becoming a software developer. Building something
+connected to my own hobbies, like movies and TV, made the work feel more
+real. It also showed me that I want a career where I keep learning, because
+there was always something new to figure out.
 
 > Finally, consider the skills you've picked up and your current career
 > trajectory. What are some things you could do to continue on your
 > career trajectory? Also, who are some mentors you could contact to help
 > you stay on your path?
 
-<!-- TODO: discuss -->
+To keep going, I could put this project on my GitHub, add it to my resume, and
+start another small project on my own. I could also practice more with Git and
+debugging. For mentors, I could talk to a professor or TA,
+an older student in Computer Science, and someone from a career fair or
+internship, and ask them for feedback on my code and my career plans.
 
 ### Changelog
-
-<!-- TODO: update CHANGELOG then delete this comment -->
 
 At the end of every assignment, you should update the
 [CHANGELOG.md](../../CHANGELOG.md) file found in the root of the project folder.
@@ -363,16 +388,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Calendar Versioning](https://calver.org/) of
 the following form: YYYY.0M.0D.
 
-## YYYY.MM.DD
+## 2026.11.07
 
 ### Added
 
-- Designed test suite for <!-- insert name of component here --> component
-- Designed two different use cases for <!-- insert name of component here --> component
+- Designed test suite for Watchlist component (Watchlist1LTest and WatchlistTest)
+- Designed two different use cases for Watchlist component (MovieNight and WeekendPlan)
 
 ### Updated
-
-- Changed design to include ...
 
 ```
 
@@ -383,8 +406,6 @@ like to accomplish that, you will need to make GitHub releases after each pull
 request merge (or at least tag your commits). This is not required.
 
 ### Submission
-
-<!-- TODO: read the submission instructions then delete this comment -->
 
 Assuming that your project is in a GitHub repo somewhere and your changes are on
 a proof-of-concept branch, then what we'll want you to do is create a pull
@@ -435,7 +456,5 @@ PDF to read this rubric as a table).
 If you'd like to give feedback for this assignment (or any assignment, really),
 make use of [this survey][survey]. Your feedback helps make assignments
 better for future students.
-
-<!-- TODO: follow the link to share your feedback then delete this comment -->
 
 [survey]: https://forms.gle/dumXHo6A4Enucdkq9
